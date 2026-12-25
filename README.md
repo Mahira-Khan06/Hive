@@ -2,7 +2,7 @@
 
 Multi-room chat with live messages, online-user lists, typing indicators and message history, built on **Node.js**, **Express** and **Socket.IO**. The chat rules (usernames, rooms, spam protection) are kept separate from the socket code, so they are unit tested on their own.
 
-![Live Demo](https://hive-production-d1da5d58.up.railway.app)
+[Live Demo](https://hive-production-d1da5d58.up.railway.app)
 
 ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-4-010101?logo=socket.io&logoColor=white)
