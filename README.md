@@ -2,8 +2,6 @@
 
 # ✧ H I V E ✧
 
-### Stay a little longer.
-
 <br>
 
 [![Launch Hive](https://img.shields.io/badge/▶%20%20LAUNCH%20LIVE%20DEMO%20%20↗-EFC5A4?style=for-the-badge&logo=railway&logoColor=292526)](https://hive-production-d1da5d58.up.railway.app/)
@@ -66,27 +64,6 @@ The project focuses on understanding the engineering behind a messaging platform
 | 🌙 | **Theme Switching** | Persistent light and dark mode preferences |
 | 📱 | **Responsive Design** | Desktop and mobile-friendly interface |
 
----
-
-## Design Palette
-
-<div align="center">
-
-**Dark Mode**
-
-![Charcoal](https://img.shields.io/badge/Charcoal-171516?style=for-the-badge)
-![Dryad Bark](https://img.shields.io/badge/Dryad%20Bark-292526?style=for-the-badge)
-![Plum](https://img.shields.io/badge/Plum-58445F?style=for-the-badge)
-![Mauve](https://img.shields.io/badge/Mauve-865768?style=for-the-badge)
-
-**Light Mode**
-
-![Lavender](https://img.shields.io/badge/Lavender-C6B4D7?style=for-the-badge)
-![Rosewood](https://img.shields.io/badge/Rosewood-CA9FA0?style=for-the-badge)
-![Peach](https://img.shields.io/badge/Peach-EFC5A4?style=for-the-badge)
-![Pearl](https://img.shields.io/badge/Pearl-F6EFEA?style=for-the-badge)
-
-</div>
 
 ---
 
@@ -408,12 +385,5 @@ No separate database installation is required.
 
 [![Open Hive](https://img.shields.io/badge/Launch%20Hive%20↗-EFC5A4?style=for-the-badge&logo=railway&logoColor=292526)](https://hive-production-d1da5d58.up.railway.app/)
 
-<br>
-
-**Designed & Developed by Mahira Khan**
-
-[![GitHub](https://img.shields.io/badge/Mahira--Khan06-292526?style=for-the-badge&logo=github&logoColor=C6B4D7)](https://github.com/Mahira-Khan06)
-
-*Built with curiosity, powered by real-time communication.*
 
 </div>
