@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hive · Room chat</title>
+    <script src="/theme.js"></script>
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/socket.io/socket.io.js"></script>
+    <script defer src="/chat.js"></script>
+  </head>
+  <body>
+    <main id="join">
+      <section class="scene">
+        <div class="brand"><i></i>Hive</div>
+        <div>
+          <small>HIVE CHAT</small>
+          <h1>Stay a little<br />longer.</h1>
+        </div>
+      </section>
+      <form id="entry">
+        <div class="controls">
+          <div class="status">Account access</div>
+          <button
+            type="button"
+            class="theme"
+            aria-label="Dark mode"
+            aria-pressed="true"
+            title="Switch to light mode"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <g class="sun">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5"
+                />
+              </g>
+              <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+            </svg>
+          </button>
+        </div>
+        <h2 id="heading">Welcome back</h2>
+        <p id="intro">Sign in to your rooms and messages.</p>
+        <label for="username">Username</label>
+        <input
+          id="username"
+          placeholder="Your username"
+          maxlength="20"
+          minlength="2"
+          pattern="[A-Za-z0-9_]{2,20}"
+          autocomplete="username"
+          required
+        />
+        <label for="password">Password</label>
+        <input
+          id="password"
+          type="password"
+          placeholder="12–128 characters"
+          minlength="12"
+          maxlength="128"
+          autocomplete="current-password"
+          required
+        />
+        <button id="enter">Sign in</button>
+        <div id="error" role="alert"></div>
+        <button id="mode" type="button">New here? Create account</button>
+      </form>
+    </main>
+    <main id="chat" hidden>
+      <header>
+        <div class="brand"><i></i>Hive</div>
+        <div class="topic">
+          <h2 id="title"></h2>
+          <div id="detail"></div>
+        </div>
+        <button id="members" aria-expanded="false" aria-controls="people">Chats</button
+        ><button
+          type="button"
+          class="theme"
+          aria-label="Dark mode"
+          aria-pressed="true"
+          title="Switch to light mode"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <g class="sun">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4L19 5"
+              />
+            </g>
+            <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+          </svg></button
+        ><button id="leave">Sign out</button>
+      </header>
+      <section class="thread">
+        <div id="actions" hidden><button id="invite">Add member</button></div>
+        <div id="messages" role="log" aria-label="Messages"></div>
+        <div id="typing"></div>
+        <form id="send">
+          <input
+            id="text"
+            aria-label="Message"
+            placeholder="Write a message…"
+            maxlength="500"
+            autocomplete="off"
+            required
+          /><button>Send</button>
+        </form>
+      </section>
+      <aside id="people">
+        <div id="identity"></div>
+        <div class="section">
+          <small>ROOMS</small><button id="newRoom" aria-label="Create room">+ New</button>
+        </div>
+        <nav id="rooms" aria-label="Rooms"></nav>
+        <div class="section"><small>DIRECT MESSAGES</small></div>
+        <nav id="users" aria-label="Direct messages"></nav>
+      </aside>
+    </main>
+    <dialog id="dialog">
+      <form id="manage">
+        <h2 id="prompt">New room</h2>
+        <label for="room" id="field">Room name</label>
+        <input id="room" required autocomplete="off" maxlength="30" />
+        <label id="lock"><input type="checkbox" id="private" /> Private · only invited members</label>
+        <p id="hint"></p>
+        <div role="alert" id="problem"></div>
+        <div class="buttons">
+          <button type="button" id="cancel">Cancel</button><button id="save">Create</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
